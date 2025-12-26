@@ -1,0 +1,100 @@
+body{
+  background-image: linear-gradient(90deg,#D81B8C,#7B1FA2,#2E136A);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+     overflow: hidden; 
+}
+.navbar{
+    display: flex;
+    margin-left:50px ;
+}
+ul{
+    display: flex;
+    list-style: none;
+    color: white;
+    margin-top: 50px;
+    font-size: 18px;
+
+}
+#logo{
+    color: white;
+    font-size: 40px;
+    margin-top: 30px;
+}
+li{
+    margin-left: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+        cursor: pointer;
+
+    }
+#bu{
+    border: 1px solid white;
+    border-radius: 7px;
+    width: 80px;
+    padding-left: 10px;
+    margin-right: 10px;
+    margin-left: 390px;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: purple;
+    background-color: white;
+ 
+}
+h1{
+    text-align: right;
+    color: white;
+}
+
+
+button{
+    margin-right: 300px;
+    margin-left: 930px;
+    color: white;
+    background-color: #7B1FA2;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    width: 220px;
+    border: none;
+    border-radius: 7px;
+}
+
+
+.class{
+    text-align: right;
+    color: white;
+    margin-right:90px;
+}
+
+#one{
+    text-align: center;
+    font-size: 13px;
+}
+#ART{
+font-size: 50px;
+margin-right: 25px;
+}
+
+img{
+    margin-right: 700px;
+     margin-top: -600px;
+    height: 300px;
+    width: 600px;
+    margin-bottom: 120px;
+}
+hr{
+    margin-left: 850px;
+    width: 300px;
+}
+#STUDIO{
+
+    letter-spacing: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    margin-right: 10px;
+}
+#p{
+    margin-right: 10px;
+    font-size: 15px;
+}
